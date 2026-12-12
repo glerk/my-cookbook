@@ -8,33 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "4ce8d2e0fcc09fec",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/index.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "0f66d1573b6fd1f8",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.0"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.0"
-            }
-          },
-          {
-            "id": "70327e4221758e2f",
+            "id": "7f56e01bf76c3b22",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -71,8 +45,7 @@
               "title": "Release Notes 1.15.1"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -237,8 +210,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "145e7f5b2696058e",
+  "active": "7f56e01bf76c3b22",
   "lastOpenFiles": [
+    "docs/Random/creamy-tomato-pasta-sauce.md",
+    "docs/Random/garlic-boursin-steak-gnocchi-bake.md",
     "docs/assets/choco-cookies.png",
     "docs/assets/Pasted image 20261025174830.png",
     "docs/Sweets/index.md",
@@ -249,27 +224,12 @@
     "docs/javascripts/recipe-scaler.js",
     "docs/Random/one-pot-taco-rice.md",
     "docs/Random/index.md",
-    "docs/Japanese/index.md",
-    "docs/index.md",
-    "README.md",
-    "Template.md",
-    "docs/Sweets/index.md",
-    "docs/Sweets/choc-chip-cookies.md",
-    "docs/Random/baked-feta-and-tomato-pasta.md",
-    "docs/Random/pesto-boursin-chicken-pasta.md",
-    "docs/Random/one-pot-taco-rice.md",
-    "docs/Random/mexican-street-corn-chicken-orzo-bake.md",
-    "docs/Random/lemon-boursin-shrimp-pasta.md",
     "docs/Random/lemon-boursin-salmon-pasta.md",
-    "docs/assets/choco-cookies.png",
-    "docs/assets/Pasted image 20261025174830.png",
-    "docs/Sweets",
-    "docs/Japanese/miso-katsu.md",
-    "docs/javascripts/recipe-scaler.js",
-    "docs/Random/chicken-enchilada-rice-bake.md",
-    "docs/recipe-scaler.js",
     "docs/assets/lemon-boursin-salmon-pasta.JPG",
+    "docs/Random/pesto-boursin-chicken-pasta.md",
+    "docs/index.md",
     "conflict-files-obsidian-git.md",
+    "docs/Japanese/miso-katsu.md",
     "docs/stylesheets/cookbook.css",
     "docs/stylesheets",
     "docs/javascripts/keep-awake.js",
@@ -282,14 +242,17 @@
     "assets",
     "New folder",
     "().md",
+    "docs/Japanese/index.md",
+    "docs/Random/mexican-street-corn-chicken-orzo-bake.md",
+    "docs/Random/chicken-enchilada-rice-bake.md",
     "docs/Japanese/Miso-Katsu.md",
+    "Template.md",
     "docs/Japanese/Gyudon.md",
     "docs/Template.md",
     "docs/Random/Mexican Street Corn Chicken Orzo Bake.md",
     "docs/Random/Chicken Bake, Meal prep idea.md",
     "mk-docks.yaml.md",
     "docs/Random/One pot Taco-Rice.md",
-    "docs/Random",
-    "docs/recipes/Random/One pot Taco-Rice.md"
+    "docs/Random"
   ]
 }
