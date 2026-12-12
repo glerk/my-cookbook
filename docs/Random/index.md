@@ -16,7 +16,6 @@ Easy meals, experiments, meal-prep ideas, and recipes that we liked enough to wr
   A hearty chicken and rice bake with enchilada flavors. 
   My grandpa used to always make this dish when we visited him back in Oklahoma, at his trailer park. Now that he croaked, I wanted to share this dish with the world, with each bite bringing another tear to our eyes. RIP Peepaw. 1959 - 2024. 
 
-
 - [Creamy Tomato Pasta Sauce](creamy-tomato-pasta-sauce.md)
   Since the main ingredient is silken tofu, this pasta sauce is high in protein, magnesuim, and fiber. It is also vegan friendly if you remove some ingredients!!!!!!!!!!!!!!!!!!!!! YIPEEEEEE!!!!!!!!
 

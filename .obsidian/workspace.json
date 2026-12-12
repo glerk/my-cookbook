@@ -39,36 +39,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Random/index.md",
+                "file": "docs/Random/creamy-tomato-pasta-sauce.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
-            }
-          },
-          {
-            "id": "33ab25040ebc184e",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.0"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.0"
-            }
-          },
-          {
-            "id": "145e7f5b2696058e",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.15.1"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.15.1"
+              "title": "creamy-tomato-pasta-sauce"
             }
           }
         ],
@@ -237,22 +213,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "145e7f5b2696058e",
+  "active": "70327e4221758e2f",
   "lastOpenFiles": [
-    "docs/assets/choco-cookies.png",
-    "docs/assets/Pasted image 20261025174830.png",
-    "docs/Sweets/index.md",
-    "docs/Sweets/choc-chip-cookies.md",
-    "docs/Sweets",
-    "docs/Random/lemon-boursin-shrimp-pasta.md",
-    "docs/Random/baked-feta-and-tomato-pasta.md",
-    "docs/javascripts/recipe-scaler.js",
-    "docs/Random/one-pot-taco-rice.md",
+    "Template.md",
+    "docs/Random/creamy-tomato-pasta-sauce.md",
     "docs/Random/index.md",
+    "docs/Random/garlic-boursin-steak-gnocchi-bake.md",
     "docs/Japanese/index.md",
     "docs/index.md",
     "README.md",
-    "Template.md",
     "docs/Sweets/index.md",
     "docs/Sweets/choc-chip-cookies.md",
     "docs/Random/baked-feta-and-tomato-pasta.md",
@@ -287,9 +256,6 @@
     "docs/Template.md",
     "docs/Random/Mexican Street Corn Chicken Orzo Bake.md",
     "docs/Random/Chicken Bake, Meal prep idea.md",
-    "mk-docks.yaml.md",
-    "docs/Random/One pot Taco-Rice.md",
-    "docs/Random",
-    "docs/recipes/Random/One pot Taco-Rice.md"
+    "mk-docks.yaml.md"
   ]
 }
