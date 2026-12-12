@@ -2,10 +2,29 @@ site_name: Jason & Pearl's Cookbook!
 
 theme:
   name: material
+  palette:
+
+    # Light Mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+    # Dark Mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
 
 extra_javascript:
   - javascripts/keep-awake.js
   - javascripts/recipe-scaler.js
-  
+
 extra_css:
   - stylesheets/cookbook.css
